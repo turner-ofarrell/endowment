@@ -11,3 +11,5 @@ RoxygenNote: 7.0.0
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/turner-ofarrell/endowment
+BugReports: https://github.com/turner-ofarrell/endowment/issues
